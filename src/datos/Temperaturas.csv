@@ -1,0 +1,2197 @@
+Ciudad,Fecha,Temperatura
+Medellín,01/01/2024,20.2
+Medellín,02/01/2024,19.2
+Medellín,03/01/2024,26.0
+Medellín,04/01/2024,22.7
+Medellín,05/01/2024,18.2
+Medellín,06/01/2024,22.3
+Medellín,07/01/2024,21.5
+Medellín,08/01/2024,27.1
+Medellín,09/01/2024,25.1
+Medellín,10/01/2024,21.4
+Medellín,11/01/2024,22.0
+Medellín,12/01/2024,18.6
+Medellín,13/01/2024,22.4
+Medellín,14/01/2024,20.1
+Medellín,15/01/2024,24.3
+Medellín,16/01/2024,24.0
+Medellín,17/01/2024,27.7
+Medellín,18/01/2024,21.1
+Medellín,19/01/2024,19.7
+Medellín,20/01/2024,27.4
+Medellín,21/01/2024,22.9
+Medellín,22/01/2024,25.0
+Medellín,23/01/2024,26.3
+Medellín,24/01/2024,19.9
+Medellín,25/01/2024,25.0
+Medellín,26/01/2024,21.9
+Medellín,27/01/2024,24.5
+Medellín,28/01/2024,22.9
+Medellín,29/01/2024,19.3
+Medellín,30/01/2024,18.2
+Medellín,31/01/2024,19.7
+Medellín,01/02/2024,19.9
+Medellín,02/02/2024,25.5
+Medellín,03/02/2024,21.1
+Medellín,04/02/2024,18.4
+Medellín,05/02/2024,19.0
+Medellín,06/02/2024,24.0
+Medellín,07/02/2024,19.9
+Medellín,08/02/2024,19.9
+Medellín,09/02/2024,27.7
+Medellín,10/02/2024,19.4
+Medellín,11/02/2024,19.3
+Medellín,12/02/2024,22.0
+Medellín,13/02/2024,21.3
+Medellín,14/02/2024,22.2
+Medellín,15/02/2024,21.6
+Medellín,16/02/2024,18.5
+Medellín,17/02/2024,21.3
+Medellín,18/02/2024,21.2
+Medellín,19/02/2024,21.6
+Medellín,20/02/2024,21.8
+Medellín,21/02/2024,26.7
+Medellín,22/02/2024,26.3
+Medellín,23/02/2024,24.1
+Medellín,24/02/2024,27.9
+Medellín,25/02/2024,22.2
+Medellín,26/02/2024,25.9
+Medellín,27/02/2024,20.3
+Medellín,28/02/2024,21.7
+Medellín,29/02/2024,21.5
+Medellín,01/03/2024,23.6
+Medellín,02/03/2024,18.4
+Medellín,03/03/2024,18.9
+Medellín,04/03/2024,26.4
+Medellín,05/03/2024,23.3
+Medellín,06/03/2024,22.0
+Medellín,07/03/2024,19.2
+Medellín,08/03/2024,19.1
+Medellín,09/03/2024,19.2
+Medellín,10/03/2024,21.7
+Medellín,11/03/2024,27.6
+Medellín,12/03/2024,18.9
+Medellín,13/03/2024,20.4
+Medellín,14/03/2024,25.8
+Medellín,15/03/2024,21.2
+Medellín,16/03/2024,20.0
+Medellín,17/03/2024,19.2
+Medellín,18/03/2024,26.0
+Medellín,19/03/2024,26.3
+Medellín,20/03/2024,19.8
+Medellín,21/03/2024,26.0
+Medellín,22/03/2024,25.1
+Medellín,23/03/2024,22.8
+Medellín,24/03/2024,26.9
+Medellín,25/03/2024,23.9
+Medellín,26/03/2024,20.9
+Medellín,27/03/2024,18.3
+Medellín,28/03/2024,24.4
+Medellín,29/03/2024,24.8
+Medellín,30/03/2024,18.5
+Medellín,31/03/2024,20.6
+Medellín,01/04/2024,23.5
+Medellín,02/04/2024,27.7
+Medellín,03/04/2024,20.9
+Medellín,04/04/2024,26.4
+Medellín,05/04/2024,18.3
+Medellín,06/04/2024,20.0
+Medellín,07/04/2024,21.3
+Medellín,08/04/2024,23.7
+Medellín,09/04/2024,26.4
+Medellín,10/04/2024,20.8
+Medellín,11/04/2024,22.8
+Medellín,12/04/2024,19.4
+Medellín,13/04/2024,20.0
+Medellín,14/04/2024,26.8
+Medellín,15/04/2024,21.6
+Medellín,16/04/2024,26.5
+Medellín,17/04/2024,23.1
+Medellín,18/04/2024,23.5
+Medellín,19/04/2024,20.0
+Medellín,20/04/2024,27.0
+Medellín,21/04/2024,21.1
+Medellín,22/04/2024,27.6
+Medellín,23/04/2024,18.3
+Medellín,24/04/2024,26.6
+Medellín,25/04/2024,23.7
+Medellín,26/04/2024,22.3
+Medellín,27/04/2024,18.0
+Medellín,28/04/2024,26.6
+Medellín,29/04/2024,18.0
+Medellín,30/04/2024,21.3
+Medellín,01/05/2024,25.7
+Medellín,02/05/2024,21.4
+Medellín,03/05/2024,19.1
+Medellín,04/05/2024,23.8
+Medellín,05/05/2024,24.5
+Medellín,06/05/2024,27.1
+Medellín,07/05/2024,24.3
+Medellín,08/05/2024,18.4
+Medellín,09/05/2024,20.2
+Medellín,10/05/2024,19.4
+Medellín,11/05/2024,24.9
+Medellín,12/05/2024,19.3
+Medellín,13/05/2024,23.9
+Medellín,14/05/2024,25.6
+Medellín,15/05/2024,21.6
+Medellín,16/05/2024,27.0
+Medellín,17/05/2024,19.1
+Medellín,18/05/2024,26.0
+Medellín,19/05/2024,19.9
+Medellín,20/05/2024,26.8
+Medellín,21/05/2024,19.3
+Medellín,22/05/2024,27.3
+Medellín,23/05/2024,22.8
+Medellín,24/05/2024,21.0
+Medellín,25/05/2024,26.3
+Medellín,26/05/2024,22.6
+Medellín,27/05/2024,19.6
+Medellín,28/05/2024,23.5
+Medellín,29/05/2024,18.3
+Medellín,30/05/2024,19.6
+Medellín,31/05/2024,24.3
+Medellín,01/06/2024,19.8
+Medellín,02/06/2024,27.9
+Medellín,03/06/2024,19.5
+Medellín,04/06/2024,24.0
+Medellín,05/06/2024,26.0
+Medellín,06/06/2024,22.7
+Medellín,07/06/2024,21.0
+Medellín,08/06/2024,22.8
+Medellín,09/06/2024,21.5
+Medellín,10/06/2024,26.5
+Medellín,11/06/2024,23.8
+Medellín,12/06/2024,18.5
+Medellín,13/06/2024,25.5
+Medellín,14/06/2024,21.0
+Medellín,15/06/2024,24.0
+Medellín,16/06/2024,23.6
+Medellín,17/06/2024,22.7
+Medellín,18/06/2024,23.9
+Medellín,19/06/2024,18.0
+Medellín,20/06/2024,21.1
+Medellín,21/06/2024,19.8
+Medellín,22/06/2024,24.2
+Medellín,23/06/2024,26.1
+Medellín,24/06/2024,21.2
+Medellín,25/06/2024,21.2
+Medellín,26/06/2024,22.2
+Medellín,27/06/2024,24.4
+Medellín,28/06/2024,21.8
+Medellín,29/06/2024,24.1
+Medellín,30/06/2024,23.4
+Medellín,01/07/2024,25.2
+Medellín,02/07/2024,21.6
+Medellín,03/07/2024,20.1
+Medellín,04/07/2024,27.5
+Medellín,05/07/2024,18.6
+Medellín,06/07/2024,25.9
+Medellín,07/07/2024,25.4
+Medellín,08/07/2024,26.6
+Medellín,09/07/2024,18.7
+Medellín,10/07/2024,25.1
+Medellín,11/07/2024,18.2
+Medellín,12/07/2024,20.2
+Medellín,13/07/2024,24.7
+Medellín,14/07/2024,26.0
+Medellín,15/07/2024,25.9
+Medellín,16/07/2024,27.9
+Medellín,17/07/2024,18.4
+Medellín,18/07/2024,18.3
+Medellín,19/07/2024,26.0
+Medellín,20/07/2024,19.1
+Medellín,21/07/2024,22.7
+Medellín,22/07/2024,20.7
+Medellín,23/07/2024,24.8
+Medellín,24/07/2024,23.9
+Medellín,25/07/2024,24.4
+Medellín,26/07/2024,22.3
+Medellín,27/07/2024,24.9
+Medellín,28/07/2024,27.4
+Medellín,29/07/2024,23.7
+Medellín,30/07/2024,23.2
+Medellín,31/07/2024,21.2
+Medellín,01/08/2024,20.3
+Medellín,02/08/2024,23.0
+Medellín,03/08/2024,23.3
+Medellín,04/08/2024,18.1
+Medellín,05/08/2024,24.7
+Medellín,06/08/2024,27.1
+Medellín,07/08/2024,23.0
+Medellín,08/08/2024,19.4
+Medellín,09/08/2024,27.0
+Medellín,10/08/2024,26.6
+Medellín,11/08/2024,21.4
+Medellín,12/08/2024,18.8
+Medellín,13/08/2024,24.4
+Medellín,14/08/2024,24.6
+Medellín,15/08/2024,21.1
+Medellín,16/08/2024,23.2
+Medellín,17/08/2024,22.2
+Medellín,18/08/2024,25.9
+Medellín,19/08/2024,22.7
+Medellín,20/08/2024,23.9
+Medellín,21/08/2024,24.1
+Medellín,22/08/2024,21.9
+Medellín,23/08/2024,22.9
+Medellín,24/08/2024,23.5
+Medellín,25/08/2024,20.2
+Medellín,26/08/2024,20.2
+Medellín,27/08/2024,27.3
+Medellín,28/08/2024,27.0
+Medellín,29/08/2024,25.9
+Medellín,30/08/2024,19.7
+Medellín,31/08/2024,25.6
+Medellín,01/09/2024,19.2
+Medellín,02/09/2024,23.2
+Medellín,03/09/2024,18.6
+Medellín,04/09/2024,27.0
+Medellín,05/09/2024,21.0
+Medellín,06/09/2024,24.4
+Medellín,07/09/2024,21.7
+Medellín,08/09/2024,21.9
+Medellín,09/09/2024,26.1
+Medellín,10/09/2024,24.6
+Medellín,11/09/2024,20.0
+Medellín,12/09/2024,19.6
+Medellín,13/09/2024,23.5
+Medellín,14/09/2024,27.5
+Medellín,15/09/2024,20.9
+Medellín,16/09/2024,26.6
+Medellín,17/09/2024,25.7
+Medellín,18/09/2024,26.3
+Medellín,19/09/2024,26.7
+Medellín,20/09/2024,20.3
+Medellín,21/09/2024,18.5
+Medellín,22/09/2024,26.5
+Medellín,23/09/2024,24.5
+Medellín,24/09/2024,25.5
+Medellín,25/09/2024,25.6
+Medellín,26/09/2024,24.2
+Medellín,27/09/2024,25.8
+Medellín,28/09/2024,19.7
+Medellín,29/09/2024,26.3
+Medellín,30/09/2024,18.9
+Medellín,01/10/2024,25.9
+Medellín,02/10/2024,26.1
+Medellín,03/10/2024,24.9
+Medellín,04/10/2024,23.5
+Medellín,05/10/2024,23.6
+Medellín,06/10/2024,24.9
+Medellín,07/10/2024,25.0
+Medellín,08/10/2024,23.3
+Medellín,09/10/2024,18.7
+Medellín,10/10/2024,25.8
+Medellín,11/10/2024,21.7
+Medellín,12/10/2024,27.6
+Medellín,13/10/2024,25.3
+Medellín,14/10/2024,23.9
+Medellín,15/10/2024,20.5
+Medellín,16/10/2024,21.5
+Medellín,17/10/2024,25.7
+Medellín,18/10/2024,22.3
+Medellín,19/10/2024,19.8
+Medellín,20/10/2024,21.1
+Medellín,21/10/2024,24.7
+Medellín,22/10/2024,27.9
+Medellín,23/10/2024,27.7
+Medellín,24/10/2024,21.0
+Medellín,25/10/2024,20.4
+Medellín,26/10/2024,19.4
+Medellín,27/10/2024,26.0
+Medellín,28/10/2024,23.7
+Medellín,29/10/2024,19.2
+Medellín,30/10/2024,23.7
+Medellín,31/10/2024,20.9
+Medellín,01/11/2024,27.5
+Medellín,02/11/2024,22.5
+Medellín,03/11/2024,18.3
+Medellín,04/11/2024,19.4
+Medellín,05/11/2024,21.3
+Medellín,06/11/2024,25.9
+Medellín,07/11/2024,19.5
+Medellín,08/11/2024,22.5
+Medellín,09/11/2024,22.9
+Medellín,10/11/2024,18.9
+Medellín,11/11/2024,25.4
+Medellín,12/11/2024,21.0
+Medellín,13/11/2024,21.5
+Medellín,14/11/2024,18.8
+Medellín,15/11/2024,23.7
+Medellín,16/11/2024,21.6
+Medellín,17/11/2024,22.1
+Medellín,18/11/2024,23.0
+Medellín,19/11/2024,22.4
+Medellín,20/11/2024,22.9
+Medellín,21/11/2024,21.6
+Medellín,22/11/2024,25.2
+Medellín,23/11/2024,20.3
+Medellín,24/11/2024,23.7
+Medellín,25/11/2024,20.5
+Medellín,26/11/2024,25.6
+Medellín,27/11/2024,24.7
+Medellín,28/11/2024,19.5
+Medellín,29/11/2024,25.2
+Medellín,30/11/2024,20.3
+Medellín,01/12/2024,20.6
+Medellín,02/12/2024,22.0
+Medellín,03/12/2024,24.6
+Medellín,04/12/2024,21.8
+Medellín,05/12/2024,24.8
+Medellín,06/12/2024,26.3
+Medellín,07/12/2024,19.0
+Medellín,08/12/2024,23.9
+Medellín,09/12/2024,23.0
+Medellín,10/12/2024,27.7
+Medellín,11/12/2024,25.4
+Medellín,12/12/2024,26.9
+Medellín,13/12/2024,22.9
+Medellín,14/12/2024,21.4
+Medellín,15/12/2024,19.5
+Medellín,16/12/2024,25.8
+Medellín,17/12/2024,23.1
+Medellín,18/12/2024,23.6
+Medellín,19/12/2024,27.8
+Medellín,20/12/2024,20.1
+Medellín,21/12/2024,22.0
+Medellín,22/12/2024,26.0
+Medellín,23/12/2024,26.5
+Medellín,24/12/2024,25.8
+Medellín,25/12/2024,18.1
+Medellín,26/12/2024,22.6
+Medellín,27/12/2024,21.1
+Medellín,28/12/2024,27.5
+Medellín,29/12/2024,19.1
+Medellín,30/12/2024,21.4
+Medellín,31/12/2024,25.6
+Bogotá,01/01/2024,15.2
+Bogotá,02/01/2024,11.1
+Bogotá,03/01/2024,17.4
+Bogotá,04/01/2024,14.5
+Bogotá,05/01/2024,8.7
+Bogotá,06/01/2024,14.6
+Bogotá,07/01/2024,13.4
+Bogotá,08/01/2024,9.7
+Bogotá,09/01/2024,17.0
+Bogotá,10/01/2024,8.2
+Bogotá,11/01/2024,19.2
+Bogotá,12/01/2024,13.5
+Bogotá,13/01/2024,10.4
+Bogotá,14/01/2024,14.3
+Bogotá,15/01/2024,8.7
+Bogotá,16/01/2024,16.0
+Bogotá,17/01/2024,7.0
+Bogotá,18/01/2024,12.7
+Bogotá,19/01/2024,13.2
+Bogotá,20/01/2024,19.1
+Bogotá,21/01/2024,11.0
+Bogotá,22/01/2024,11.6
+Bogotá,23/01/2024,15.3
+Bogotá,24/01/2024,13.7
+Bogotá,25/01/2024,16.9
+Bogotá,26/01/2024,19.2
+Bogotá,27/01/2024,10.1
+Bogotá,28/01/2024,8.2
+Bogotá,29/01/2024,9.1
+Bogotá,30/01/2024,14.8
+Bogotá,31/01/2024,13.0
+Bogotá,01/02/2024,16.2
+Bogotá,02/02/2024,10.3
+Bogotá,03/02/2024,10.7
+Bogotá,04/02/2024,11.5
+Bogotá,05/02/2024,10.1
+Bogotá,06/02/2024,17.0
+Bogotá,07/02/2024,9.3
+Bogotá,08/02/2024,7.5
+Bogotá,09/02/2024,14.5
+Bogotá,10/02/2024,16.4
+Bogotá,11/02/2024,15.6
+Bogotá,12/02/2024,10.9
+Bogotá,13/02/2024,10.4
+Bogotá,14/02/2024,17.3
+Bogotá,15/02/2024,18.8
+Bogotá,16/02/2024,19.9
+Bogotá,17/02/2024,11.3
+Bogotá,18/02/2024,11.4
+Bogotá,19/02/2024,14.4
+Bogotá,20/02/2024,11.7
+Bogotá,21/02/2024,13.0
+Bogotá,22/02/2024,18.5
+Bogotá,23/02/2024,7.0
+Bogotá,24/02/2024,11.9
+Bogotá,25/02/2024,7.4
+Bogotá,26/02/2024,9.4
+Bogotá,27/02/2024,16.8
+Bogotá,28/02/2024,17.1
+Bogotá,29/02/2024,7.8
+Bogotá,01/03/2024,10.2
+Bogotá,02/03/2024,15.7
+Bogotá,03/03/2024,14.3
+Bogotá,04/03/2024,11.5
+Bogotá,05/03/2024,9.3
+Bogotá,06/03/2024,8.8
+Bogotá,07/03/2024,9.5
+Bogotá,08/03/2024,10.2
+Bogotá,09/03/2024,17.1
+Bogotá,10/03/2024,14.6
+Bogotá,11/03/2024,12.3
+Bogotá,12/03/2024,13.6
+Bogotá,13/03/2024,10.3
+Bogotá,14/03/2024,8.6
+Bogotá,15/03/2024,17.4
+Bogotá,16/03/2024,16.2
+Bogotá,17/03/2024,19.2
+Bogotá,18/03/2024,10.1
+Bogotá,19/03/2024,8.6
+Bogotá,20/03/2024,19.5
+Bogotá,21/03/2024,13.5
+Bogotá,22/03/2024,9.3
+Bogotá,23/03/2024,12.9
+Bogotá,24/03/2024,14.9
+Bogotá,25/03/2024,8.7
+Bogotá,26/03/2024,8.4
+Bogotá,27/03/2024,19.4
+Bogotá,28/03/2024,13.6
+Bogotá,29/03/2024,18.8
+Bogotá,30/03/2024,14.1
+Bogotá,31/03/2024,9.5
+Bogotá,01/04/2024,17.3
+Bogotá,02/04/2024,11.9
+Bogotá,03/04/2024,8.7
+Bogotá,04/04/2024,18.0
+Bogotá,05/04/2024,14.6
+Bogotá,06/04/2024,12.2
+Bogotá,07/04/2024,7.5
+Bogotá,08/04/2024,13.3
+Bogotá,09/04/2024,12.2
+Bogotá,10/04/2024,16.8
+Bogotá,11/04/2024,7.6
+Bogotá,12/04/2024,7.0
+Bogotá,13/04/2024,13.7
+Bogotá,14/04/2024,8.6
+Bogotá,15/04/2024,18.7
+Bogotá,16/04/2024,19.4
+Bogotá,17/04/2024,13.8
+Bogotá,18/04/2024,13.9
+Bogotá,19/04/2024,14.1
+Bogotá,20/04/2024,11.8
+Bogotá,21/04/2024,10.2
+Bogotá,22/04/2024,19.0
+Bogotá,23/04/2024,14.5
+Bogotá,24/04/2024,17.0
+Bogotá,25/04/2024,12.5
+Bogotá,26/04/2024,13.3
+Bogotá,27/04/2024,19.9
+Bogotá,28/04/2024,7.0
+Bogotá,29/04/2024,12.0
+Bogotá,30/04/2024,10.6
+Bogotá,01/05/2024,15.6
+Bogotá,02/05/2024,13.2
+Bogotá,03/05/2024,18.2
+Bogotá,04/05/2024,16.8
+Bogotá,05/05/2024,14.8
+Bogotá,06/05/2024,15.0
+Bogotá,07/05/2024,7.2
+Bogotá,08/05/2024,9.9
+Bogotá,09/05/2024,11.4
+Bogotá,10/05/2024,8.1
+Bogotá,11/05/2024,9.3
+Bogotá,12/05/2024,9.9
+Bogotá,13/05/2024,16.3
+Bogotá,14/05/2024,17.7
+Bogotá,15/05/2024,14.7
+Bogotá,16/05/2024,7.3
+Bogotá,17/05/2024,13.0
+Bogotá,18/05/2024,12.3
+Bogotá,19/05/2024,19.2
+Bogotá,20/05/2024,17.3
+Bogotá,21/05/2024,8.9
+Bogotá,22/05/2024,12.8
+Bogotá,23/05/2024,15.0
+Bogotá,24/05/2024,14.8
+Bogotá,25/05/2024,16.9
+Bogotá,26/05/2024,8.3
+Bogotá,27/05/2024,11.0
+Bogotá,28/05/2024,11.7
+Bogotá,29/05/2024,8.9
+Bogotá,30/05/2024,16.2
+Bogotá,31/05/2024,7.3
+Bogotá,01/06/2024,12.4
+Bogotá,02/06/2024,10.5
+Bogotá,03/06/2024,8.9
+Bogotá,04/06/2024,7.3
+Bogotá,05/06/2024,8.6
+Bogotá,06/06/2024,7.6
+Bogotá,07/06/2024,11.9
+Bogotá,08/06/2024,10.7
+Bogotá,09/06/2024,14.3
+Bogotá,10/06/2024,7.8
+Bogotá,11/06/2024,14.9
+Bogotá,12/06/2024,19.6
+Bogotá,13/06/2024,16.0
+Bogotá,14/06/2024,8.5
+Bogotá,15/06/2024,7.4
+Bogotá,16/06/2024,14.4
+Bogotá,17/06/2024,10.3
+Bogotá,18/06/2024,13.0
+Bogotá,19/06/2024,13.1
+Bogotá,20/06/2024,9.6
+Bogotá,21/06/2024,7.7
+Bogotá,22/06/2024,16.8
+Bogotá,23/06/2024,20.0
+Bogotá,24/06/2024,15.1
+Bogotá,25/06/2024,7.3
+Bogotá,26/06/2024,10.8
+Bogotá,27/06/2024,13.0
+Bogotá,28/06/2024,10.4
+Bogotá,29/06/2024,15.1
+Bogotá,30/06/2024,7.4
+Bogotá,01/07/2024,12.5
+Bogotá,02/07/2024,15.8
+Bogotá,03/07/2024,13.7
+Bogotá,04/07/2024,14.8
+Bogotá,05/07/2024,15.8
+Bogotá,06/07/2024,12.4
+Bogotá,07/07/2024,10.2
+Bogotá,08/07/2024,13.4
+Bogotá,09/07/2024,9.7
+Bogotá,10/07/2024,13.8
+Bogotá,11/07/2024,19.3
+Bogotá,12/07/2024,8.3
+Bogotá,13/07/2024,9.0
+Bogotá,14/07/2024,11.9
+Bogotá,15/07/2024,13.0
+Bogotá,16/07/2024,7.1
+Bogotá,17/07/2024,20.0
+Bogotá,18/07/2024,7.4
+Bogotá,19/07/2024,15.8
+Bogotá,20/07/2024,18.7
+Bogotá,21/07/2024,9.2
+Bogotá,22/07/2024,14.4
+Bogotá,23/07/2024,9.2
+Bogotá,24/07/2024,14.0
+Bogotá,25/07/2024,18.1
+Bogotá,26/07/2024,12.4
+Bogotá,27/07/2024,14.4
+Bogotá,28/07/2024,13.3
+Bogotá,29/07/2024,7.9
+Bogotá,30/07/2024,17.4
+Bogotá,31/07/2024,9.2
+Bogotá,01/08/2024,16.3
+Bogotá,02/08/2024,16.0
+Bogotá,03/08/2024,12.1
+Bogotá,04/08/2024,10.4
+Bogotá,05/08/2024,11.3
+Bogotá,06/08/2024,7.3
+Bogotá,07/08/2024,9.1
+Bogotá,08/08/2024,15.4
+Bogotá,09/08/2024,7.3
+Bogotá,10/08/2024,20.0
+Bogotá,11/08/2024,9.8
+Bogotá,12/08/2024,18.5
+Bogotá,13/08/2024,10.7
+Bogotá,14/08/2024,15.6
+Bogotá,15/08/2024,11.7
+Bogotá,16/08/2024,16.0
+Bogotá,17/08/2024,17.1
+Bogotá,18/08/2024,15.9
+Bogotá,19/08/2024,18.3
+Bogotá,20/08/2024,14.4
+Bogotá,21/08/2024,14.2
+Bogotá,22/08/2024,13.6
+Bogotá,23/08/2024,7.5
+Bogotá,24/08/2024,13.0
+Bogotá,25/08/2024,12.0
+Bogotá,26/08/2024,11.9
+Bogotá,27/08/2024,10.7
+Bogotá,28/08/2024,12.2
+Bogotá,29/08/2024,13.9
+Bogotá,30/08/2024,11.8
+Bogotá,31/08/2024,15.0
+Bogotá,01/09/2024,8.0
+Bogotá,02/09/2024,17.3
+Bogotá,03/09/2024,13.9
+Bogotá,04/09/2024,9.4
+Bogotá,05/09/2024,10.9
+Bogotá,06/09/2024,8.9
+Bogotá,07/09/2024,10.9
+Bogotá,08/09/2024,12.9
+Bogotá,09/09/2024,10.0
+Bogotá,10/09/2024,15.8
+Bogotá,11/09/2024,18.9
+Bogotá,12/09/2024,8.4
+Bogotá,13/09/2024,15.5
+Bogotá,14/09/2024,8.5
+Bogotá,15/09/2024,7.9
+Bogotá,16/09/2024,9.2
+Bogotá,17/09/2024,17.0
+Bogotá,18/09/2024,12.1
+Bogotá,19/09/2024,8.1
+Bogotá,20/09/2024,14.4
+Bogotá,21/09/2024,11.1
+Bogotá,22/09/2024,9.3
+Bogotá,23/09/2024,7.8
+Bogotá,24/09/2024,10.3
+Bogotá,25/09/2024,15.6
+Bogotá,26/09/2024,13.3
+Bogotá,27/09/2024,13.6
+Bogotá,28/09/2024,13.1
+Bogotá,29/09/2024,9.6
+Bogotá,30/09/2024,11.3
+Bogotá,01/10/2024,16.1
+Bogotá,02/10/2024,17.5
+Bogotá,03/10/2024,8.1
+Bogotá,04/10/2024,16.6
+Bogotá,05/10/2024,9.8
+Bogotá,06/10/2024,10.0
+Bogotá,07/10/2024,19.8
+Bogotá,08/10/2024,9.9
+Bogotá,09/10/2024,13.3
+Bogotá,10/10/2024,15.7
+Bogotá,11/10/2024,13.7
+Bogotá,12/10/2024,8.6
+Bogotá,13/10/2024,13.1
+Bogotá,14/10/2024,7.4
+Bogotá,15/10/2024,12.6
+Bogotá,16/10/2024,10.6
+Bogotá,17/10/2024,18.1
+Bogotá,18/10/2024,12.6
+Bogotá,19/10/2024,9.1
+Bogotá,20/10/2024,8.4
+Bogotá,21/10/2024,17.2
+Bogotá,22/10/2024,10.4
+Bogotá,23/10/2024,17.3
+Bogotá,24/10/2024,8.8
+Bogotá,25/10/2024,14.1
+Bogotá,26/10/2024,18.4
+Bogotá,27/10/2024,17.2
+Bogotá,28/10/2024,18.4
+Bogotá,29/10/2024,15.2
+Bogotá,30/10/2024,13.5
+Bogotá,31/10/2024,11.4
+Bogotá,01/11/2024,16.0
+Bogotá,02/11/2024,18.6
+Bogotá,03/11/2024,12.7
+Bogotá,04/11/2024,19.8
+Bogotá,05/11/2024,11.4
+Bogotá,06/11/2024,17.7
+Bogotá,07/11/2024,18.2
+Bogotá,08/11/2024,14.5
+Bogotá,09/11/2024,15.4
+Bogotá,10/11/2024,11.8
+Bogotá,11/11/2024,12.9
+Bogotá,12/11/2024,12.7
+Bogotá,13/11/2024,12.0
+Bogotá,14/11/2024,15.1
+Bogotá,15/11/2024,19.5
+Bogotá,16/11/2024,13.9
+Bogotá,17/11/2024,13.0
+Bogotá,18/11/2024,8.7
+Bogotá,19/11/2024,16.8
+Bogotá,20/11/2024,7.7
+Bogotá,21/11/2024,11.2
+Bogotá,22/11/2024,14.7
+Bogotá,23/11/2024,15.8
+Bogotá,24/11/2024,14.1
+Bogotá,25/11/2024,14.2
+Bogotá,26/11/2024,16.4
+Bogotá,27/11/2024,15.1
+Bogotá,28/11/2024,11.3
+Bogotá,29/11/2024,14.6
+Bogotá,30/11/2024,16.5
+Bogotá,01/12/2024,14.7
+Bogotá,02/12/2024,9.4
+Bogotá,03/12/2024,19.8
+Bogotá,04/12/2024,14.8
+Bogotá,05/12/2024,10.0
+Bogotá,06/12/2024,10.5
+Bogotá,07/12/2024,17.1
+Bogotá,08/12/2024,13.6
+Bogotá,09/12/2024,13.2
+Bogotá,10/12/2024,8.4
+Bogotá,11/12/2024,10.8
+Bogotá,12/12/2024,15.1
+Bogotá,13/12/2024,12.9
+Bogotá,14/12/2024,15.1
+Bogotá,15/12/2024,16.4
+Bogotá,16/12/2024,10.5
+Bogotá,17/12/2024,9.2
+Bogotá,18/12/2024,10.1
+Bogotá,19/12/2024,16.5
+Bogotá,20/12/2024,17.7
+Bogotá,21/12/2024,10.0
+Bogotá,22/12/2024,19.5
+Bogotá,23/12/2024,13.0
+Bogotá,24/12/2024,13.2
+Bogotá,25/12/2024,7.6
+Bogotá,26/12/2024,15.4
+Bogotá,27/12/2024,11.3
+Bogotá,28/12/2024,17.9
+Bogotá,29/12/2024,12.5
+Bogotá,30/12/2024,7.0
+Bogotá,31/12/2024,19.6
+San Andrés Islas,01/01/2024,30.9
+San Andrés Islas,02/01/2024,25.3
+San Andrés Islas,03/01/2024,30.5
+San Andrés Islas,04/01/2024,26.1
+San Andrés Islas,05/01/2024,27.2
+San Andrés Islas,06/01/2024,28.8
+San Andrés Islas,07/01/2024,27.9
+San Andrés Islas,08/01/2024,30.5
+San Andrés Islas,09/01/2024,27.6
+San Andrés Islas,10/01/2024,30.0
+San Andrés Islas,11/01/2024,26.3
+San Andrés Islas,12/01/2024,25.6
+San Andrés Islas,13/01/2024,25.8
+San Andrés Islas,14/01/2024,30.6
+San Andrés Islas,15/01/2024,27.1
+San Andrés Islas,16/01/2024,25.8
+San Andrés Islas,17/01/2024,29.8
+San Andrés Islas,18/01/2024,27.5
+San Andrés Islas,19/01/2024,26.9
+San Andrés Islas,20/01/2024,29.0
+San Andrés Islas,21/01/2024,30.1
+San Andrés Islas,22/01/2024,30.5
+San Andrés Islas,23/01/2024,28.6
+San Andrés Islas,24/01/2024,28.3
+San Andrés Islas,25/01/2024,29.5
+San Andrés Islas,26/01/2024,28.5
+San Andrés Islas,27/01/2024,27.9
+San Andrés Islas,28/01/2024,26.1
+San Andrés Islas,29/01/2024,30.6
+San Andrés Islas,30/01/2024,25.5
+San Andrés Islas,31/01/2024,30.3
+San Andrés Islas,01/02/2024,28.8
+San Andrés Islas,02/02/2024,27.6
+San Andrés Islas,03/02/2024,29.9
+San Andrés Islas,04/02/2024,25.7
+San Andrés Islas,05/02/2024,26.1
+San Andrés Islas,06/02/2024,29.2
+San Andrés Islas,07/02/2024,29.9
+San Andrés Islas,08/02/2024,29.9
+San Andrés Islas,09/02/2024,30.5
+San Andrés Islas,10/02/2024,30.8
+San Andrés Islas,11/02/2024,26.8
+San Andrés Islas,12/02/2024,29.0
+San Andrés Islas,13/02/2024,27.5
+San Andrés Islas,14/02/2024,26.7
+San Andrés Islas,15/02/2024,30.0
+San Andrés Islas,16/02/2024,29.3
+San Andrés Islas,17/02/2024,28.1
+San Andrés Islas,18/02/2024,25.4
+San Andrés Islas,19/02/2024,28.6
+San Andrés Islas,20/02/2024,30.8
+San Andrés Islas,21/02/2024,25.9
+San Andrés Islas,22/02/2024,30.0
+San Andrés Islas,23/02/2024,31.0
+San Andrés Islas,24/02/2024,27.6
+San Andrés Islas,25/02/2024,30.5
+San Andrés Islas,26/02/2024,26.5
+San Andrés Islas,27/02/2024,26.5
+San Andrés Islas,28/02/2024,27.8
+San Andrés Islas,29/02/2024,29.3
+San Andrés Islas,01/03/2024,25.9
+San Andrés Islas,02/03/2024,29.7
+San Andrés Islas,03/03/2024,29.9
+San Andrés Islas,04/03/2024,28.1
+San Andrés Islas,05/03/2024,27.1
+San Andrés Islas,06/03/2024,27.5
+San Andrés Islas,07/03/2024,27.1
+San Andrés Islas,08/03/2024,25.5
+San Andrés Islas,09/03/2024,27.2
+San Andrés Islas,10/03/2024,29.2
+San Andrés Islas,11/03/2024,30.5
+San Andrés Islas,12/03/2024,26.4
+San Andrés Islas,13/03/2024,30.9
+San Andrés Islas,14/03/2024,28.2
+San Andrés Islas,15/03/2024,28.5
+San Andrés Islas,16/03/2024,27.5
+San Andrés Islas,17/03/2024,27.9
+San Andrés Islas,18/03/2024,27.9
+San Andrés Islas,19/03/2024,28.9
+San Andrés Islas,20/03/2024,26.1
+San Andrés Islas,21/03/2024,30.5
+San Andrés Islas,22/03/2024,29.2
+San Andrés Islas,23/03/2024,25.9
+San Andrés Islas,24/03/2024,26.1
+San Andrés Islas,25/03/2024,26.0
+San Andrés Islas,26/03/2024,28.8
+San Andrés Islas,27/03/2024,29.5
+San Andrés Islas,28/03/2024,27.3
+San Andrés Islas,29/03/2024,28.3
+San Andrés Islas,30/03/2024,27.4
+San Andrés Islas,31/03/2024,30.0
+San Andrés Islas,01/04/2024,28.7
+San Andrés Islas,02/04/2024,26.9
+San Andrés Islas,03/04/2024,30.5
+San Andrés Islas,04/04/2024,30.8
+San Andrés Islas,05/04/2024,28.3
+San Andrés Islas,06/04/2024,25.7
+San Andrés Islas,07/04/2024,28.0
+San Andrés Islas,08/04/2024,30.5
+San Andrés Islas,09/04/2024,25.5
+San Andrés Islas,10/04/2024,25.4
+San Andrés Islas,11/04/2024,30.9
+San Andrés Islas,12/04/2024,30.8
+San Andrés Islas,13/04/2024,27.7
+San Andrés Islas,14/04/2024,26.3
+San Andrés Islas,15/04/2024,26.5
+San Andrés Islas,16/04/2024,30.0
+San Andrés Islas,17/04/2024,25.8
+San Andrés Islas,18/04/2024,30.0
+San Andrés Islas,19/04/2024,29.3
+San Andrés Islas,20/04/2024,25.9
+San Andrés Islas,21/04/2024,26.8
+San Andrés Islas,22/04/2024,30.7
+San Andrés Islas,23/04/2024,25.4
+San Andrés Islas,24/04/2024,25.8
+San Andrés Islas,25/04/2024,28.3
+San Andrés Islas,26/04/2024,30.2
+San Andrés Islas,27/04/2024,29.5
+San Andrés Islas,28/04/2024,25.3
+San Andrés Islas,29/04/2024,28.9
+San Andrés Islas,30/04/2024,27.7
+San Andrés Islas,01/05/2024,27.6
+San Andrés Islas,02/05/2024,29.5
+San Andrés Islas,03/05/2024,26.8
+San Andrés Islas,04/05/2024,28.4
+San Andrés Islas,05/05/2024,29.4
+San Andrés Islas,06/05/2024,27.8
+San Andrés Islas,07/05/2024,25.4
+San Andrés Islas,08/05/2024,26.5
+San Andrés Islas,09/05/2024,25.7
+San Andrés Islas,10/05/2024,30.1
+San Andrés Islas,11/05/2024,26.8
+San Andrés Islas,12/05/2024,27.7
+San Andrés Islas,13/05/2024,26.9
+San Andrés Islas,14/05/2024,30.0
+San Andrés Islas,15/05/2024,26.5
+San Andrés Islas,16/05/2024,28.3
+San Andrés Islas,17/05/2024,28.2
+San Andrés Islas,18/05/2024,26.5
+San Andrés Islas,19/05/2024,29.6
+San Andrés Islas,20/05/2024,25.9
+San Andrés Islas,21/05/2024,30.7
+San Andrés Islas,22/05/2024,27.1
+San Andrés Islas,23/05/2024,28.0
+San Andrés Islas,24/05/2024,29.7
+San Andrés Islas,25/05/2024,25.4
+San Andrés Islas,26/05/2024,26.0
+San Andrés Islas,27/05/2024,29.7
+San Andrés Islas,28/05/2024,27.4
+San Andrés Islas,29/05/2024,26.4
+San Andrés Islas,30/05/2024,30.9
+San Andrés Islas,31/05/2024,28.1
+San Andrés Islas,01/06/2024,27.6
+San Andrés Islas,02/06/2024,28.1
+San Andrés Islas,03/06/2024,30.8
+San Andrés Islas,04/06/2024,25.3
+San Andrés Islas,05/06/2024,26.1
+San Andrés Islas,06/06/2024,28.4
+San Andrés Islas,07/06/2024,25.7
+San Andrés Islas,08/06/2024,27.5
+San Andrés Islas,09/06/2024,25.0
+San Andrés Islas,10/06/2024,29.0
+San Andrés Islas,11/06/2024,25.5
+San Andrés Islas,12/06/2024,26.7
+San Andrés Islas,13/06/2024,26.7
+San Andrés Islas,14/06/2024,30.2
+San Andrés Islas,15/06/2024,29.7
+San Andrés Islas,16/06/2024,26.0
+San Andrés Islas,17/06/2024,30.8
+San Andrés Islas,18/06/2024,30.0
+San Andrés Islas,19/06/2024,27.2
+San Andrés Islas,20/06/2024,27.4
+San Andrés Islas,21/06/2024,25.9
+San Andrés Islas,22/06/2024,28.4
+San Andrés Islas,23/06/2024,28.1
+San Andrés Islas,24/06/2024,27.3
+San Andrés Islas,25/06/2024,29.8
+San Andrés Islas,26/06/2024,25.2
+San Andrés Islas,27/06/2024,30.3
+San Andrés Islas,28/06/2024,29.1
+San Andrés Islas,29/06/2024,25.5
+San Andrés Islas,30/06/2024,28.5
+San Andrés Islas,01/07/2024,28.0
+San Andrés Islas,02/07/2024,26.9
+San Andrés Islas,03/07/2024,29.5
+San Andrés Islas,04/07/2024,26.2
+San Andrés Islas,05/07/2024,25.8
+San Andrés Islas,06/07/2024,26.7
+San Andrés Islas,07/07/2024,30.7
+San Andrés Islas,08/07/2024,28.6
+San Andrés Islas,09/07/2024,30.1
+San Andrés Islas,10/07/2024,30.3
+San Andrés Islas,11/07/2024,26.0
+San Andrés Islas,12/07/2024,26.5
+San Andrés Islas,13/07/2024,25.9
+San Andrés Islas,14/07/2024,30.7
+San Andrés Islas,15/07/2024,29.0
+San Andrés Islas,16/07/2024,27.2
+San Andrés Islas,17/07/2024,29.7
+San Andrés Islas,18/07/2024,26.9
+San Andrés Islas,19/07/2024,27.4
+San Andrés Islas,20/07/2024,28.4
+San Andrés Islas,21/07/2024,28.4
+San Andrés Islas,22/07/2024,30.3
+San Andrés Islas,23/07/2024,27.0
+San Andrés Islas,24/07/2024,29.2
+San Andrés Islas,25/07/2024,28.6
+San Andrés Islas,26/07/2024,27.2
+San Andrés Islas,27/07/2024,28.3
+San Andrés Islas,28/07/2024,28.6
+San Andrés Islas,29/07/2024,29.2
+San Andrés Islas,30/07/2024,30.7
+San Andrés Islas,31/07/2024,26.3
+San Andrés Islas,01/08/2024,29.5
+San Andrés Islas,02/08/2024,26.1
+San Andrés Islas,03/08/2024,29.8
+San Andrés Islas,04/08/2024,26.0
+San Andrés Islas,05/08/2024,29.4
+San Andrés Islas,06/08/2024,30.7
+San Andrés Islas,07/08/2024,25.7
+San Andrés Islas,08/08/2024,27.6
+San Andrés Islas,09/08/2024,28.6
+San Andrés Islas,10/08/2024,30.2
+San Andrés Islas,11/08/2024,26.5
+San Andrés Islas,12/08/2024,25.0
+San Andrés Islas,13/08/2024,29.4
+San Andrés Islas,14/08/2024,29.3
+San Andrés Islas,15/08/2024,29.5
+San Andrés Islas,16/08/2024,26.2
+San Andrés Islas,17/08/2024,30.5
+San Andrés Islas,18/08/2024,26.5
+San Andrés Islas,19/08/2024,29.5
+San Andrés Islas,20/08/2024,29.4
+San Andrés Islas,21/08/2024,27.0
+San Andrés Islas,22/08/2024,25.6
+San Andrés Islas,23/08/2024,26.1
+San Andrés Islas,24/08/2024,25.7
+San Andrés Islas,25/08/2024,27.6
+San Andrés Islas,26/08/2024,26.7
+San Andrés Islas,27/08/2024,27.0
+San Andrés Islas,28/08/2024,25.6
+San Andrés Islas,29/08/2024,27.1
+San Andrés Islas,30/08/2024,29.0
+San Andrés Islas,31/08/2024,25.4
+San Andrés Islas,01/09/2024,26.4
+San Andrés Islas,02/09/2024,27.8
+San Andrés Islas,03/09/2024,27.0
+San Andrés Islas,04/09/2024,30.7
+San Andrés Islas,05/09/2024,27.0
+San Andrés Islas,06/09/2024,29.8
+San Andrés Islas,07/09/2024,29.8
+San Andrés Islas,08/09/2024,29.4
+San Andrés Islas,09/09/2024,25.3
+San Andrés Islas,10/09/2024,29.5
+San Andrés Islas,11/09/2024,29.5
+San Andrés Islas,12/09/2024,28.4
+San Andrés Islas,13/09/2024,28.1
+San Andrés Islas,14/09/2024,29.0
+San Andrés Islas,15/09/2024,27.1
+San Andrés Islas,16/09/2024,30.2
+San Andrés Islas,17/09/2024,25.4
+San Andrés Islas,18/09/2024,28.5
+San Andrés Islas,19/09/2024,26.8
+San Andrés Islas,20/09/2024,29.1
+San Andrés Islas,21/09/2024,25.2
+San Andrés Islas,22/09/2024,30.1
+San Andrés Islas,23/09/2024,26.1
+San Andrés Islas,24/09/2024,26.4
+San Andrés Islas,25/09/2024,28.6
+San Andrés Islas,26/09/2024,29.7
+San Andrés Islas,27/09/2024,26.0
+San Andrés Islas,28/09/2024,30.6
+San Andrés Islas,29/09/2024,26.1
+San Andrés Islas,30/09/2024,30.7
+San Andrés Islas,01/10/2024,27.0
+San Andrés Islas,02/10/2024,26.7
+San Andrés Islas,03/10/2024,29.3
+San Andrés Islas,04/10/2024,28.0
+San Andrés Islas,05/10/2024,29.7
+San Andrés Islas,06/10/2024,28.0
+San Andrés Islas,07/10/2024,28.2
+San Andrés Islas,08/10/2024,28.0
+San Andrés Islas,09/10/2024,30.4
+San Andrés Islas,10/10/2024,27.9
+San Andrés Islas,11/10/2024,25.2
+San Andrés Islas,12/10/2024,31.0
+San Andrés Islas,13/10/2024,30.1
+San Andrés Islas,14/10/2024,29.4
+San Andrés Islas,15/10/2024,25.6
+San Andrés Islas,16/10/2024,25.4
+San Andrés Islas,17/10/2024,30.4
+San Andrés Islas,18/10/2024,28.4
+San Andrés Islas,19/10/2024,27.1
+San Andrés Islas,20/10/2024,30.8
+San Andrés Islas,21/10/2024,25.6
+San Andrés Islas,22/10/2024,30.9
+San Andrés Islas,23/10/2024,30.3
+San Andrés Islas,24/10/2024,29.7
+San Andrés Islas,25/10/2024,26.9
+San Andrés Islas,26/10/2024,28.4
+San Andrés Islas,27/10/2024,27.8
+San Andrés Islas,28/10/2024,26.2
+San Andrés Islas,29/10/2024,29.0
+San Andrés Islas,30/10/2024,28.5
+San Andrés Islas,31/10/2024,26.2
+San Andrés Islas,01/11/2024,29.8
+San Andrés Islas,02/11/2024,27.9
+San Andrés Islas,03/11/2024,27.4
+San Andrés Islas,04/11/2024,29.8
+San Andrés Islas,05/11/2024,25.2
+San Andrés Islas,06/11/2024,30.5
+San Andrés Islas,07/11/2024,27.3
+San Andrés Islas,08/11/2024,30.8
+San Andrés Islas,09/11/2024,26.0
+San Andrés Islas,10/11/2024,30.1
+San Andrés Islas,11/11/2024,26.9
+San Andrés Islas,12/11/2024,27.8
+San Andrés Islas,13/11/2024,30.0
+San Andrés Islas,14/11/2024,25.5
+San Andrés Islas,15/11/2024,28.4
+San Andrés Islas,16/11/2024,28.1
+San Andrés Islas,17/11/2024,30.9
+San Andrés Islas,18/11/2024,28.4
+San Andrés Islas,19/11/2024,25.1
+San Andrés Islas,20/11/2024,26.9
+San Andrés Islas,21/11/2024,27.6
+San Andrés Islas,22/11/2024,27.0
+San Andrés Islas,23/11/2024,28.9
+San Andrés Islas,24/11/2024,30.1
+San Andrés Islas,25/11/2024,28.5
+San Andrés Islas,26/11/2024,29.7
+San Andrés Islas,27/11/2024,26.6
+San Andrés Islas,28/11/2024,27.7
+San Andrés Islas,29/11/2024,25.9
+San Andrés Islas,30/11/2024,25.3
+San Andrés Islas,01/12/2024,26.1
+San Andrés Islas,02/12/2024,25.1
+San Andrés Islas,03/12/2024,30.9
+San Andrés Islas,04/12/2024,27.7
+San Andrés Islas,05/12/2024,27.5
+San Andrés Islas,06/12/2024,27.1
+San Andrés Islas,07/12/2024,28.0
+San Andrés Islas,08/12/2024,26.7
+San Andrés Islas,09/12/2024,27.1
+San Andrés Islas,10/12/2024,28.3
+San Andrés Islas,11/12/2024,27.0
+San Andrés Islas,12/12/2024,28.4
+San Andrés Islas,13/12/2024,27.7
+San Andrés Islas,14/12/2024,30.9
+San Andrés Islas,15/12/2024,25.2
+San Andrés Islas,16/12/2024,28.0
+San Andrés Islas,17/12/2024,28.7
+San Andrés Islas,18/12/2024,29.9
+San Andrés Islas,19/12/2024,25.3
+San Andrés Islas,20/12/2024,25.8
+San Andrés Islas,21/12/2024,29.2
+San Andrés Islas,22/12/2024,25.5
+San Andrés Islas,23/12/2024,26.1
+San Andrés Islas,24/12/2024,25.2
+San Andrés Islas,25/12/2024,30.3
+San Andrés Islas,26/12/2024,25.6
+San Andrés Islas,27/12/2024,26.4
+San Andrés Islas,28/12/2024,25.0
+San Andrés Islas,29/12/2024,25.1
+San Andrés Islas,30/12/2024,30.4
+San Andrés Islas,31/12/2024,28.1
+Cartagena,01/01/2024,27.6
+Cartagena,02/01/2024,33.0
+Cartagena,03/01/2024,27.1
+Cartagena,04/01/2024,32.7
+Cartagena,05/01/2024,27.5
+Cartagena,06/01/2024,27.9
+Cartagena,07/01/2024,29.2
+Cartagena,08/01/2024,26.4
+Cartagena,09/01/2024,32.7
+Cartagena,10/01/2024,29.4
+Cartagena,11/01/2024,32.5
+Cartagena,12/01/2024,27.6
+Cartagena,13/01/2024,29.2
+Cartagena,14/01/2024,27.9
+Cartagena,15/01/2024,29.7
+Cartagena,16/01/2024,26.4
+Cartagena,17/01/2024,28.5
+Cartagena,18/01/2024,30.4
+Cartagena,19/01/2024,29.5
+Cartagena,20/01/2024,27.6
+Cartagena,21/01/2024,29.3
+Cartagena,22/01/2024,30.6
+Cartagena,23/01/2024,28.4
+Cartagena,24/01/2024,29.8
+Cartagena,25/01/2024,28.9
+Cartagena,26/01/2024,27.6
+Cartagena,27/01/2024,27.5
+Cartagena,28/01/2024,31.3
+Cartagena,29/01/2024,27.3
+Cartagena,30/01/2024,27.6
+Cartagena,31/01/2024,27.0
+Cartagena,01/02/2024,28.1
+Cartagena,02/02/2024,28.3
+Cartagena,03/02/2024,26.8
+Cartagena,04/02/2024,28.9
+Cartagena,05/02/2024,28.6
+Cartagena,06/02/2024,27.8
+Cartagena,07/02/2024,27.8
+Cartagena,08/02/2024,31.0
+Cartagena,09/02/2024,32.4
+Cartagena,10/02/2024,30.6
+Cartagena,11/02/2024,30.8
+Cartagena,12/02/2024,29.0
+Cartagena,13/02/2024,30.5
+Cartagena,14/02/2024,30.9
+Cartagena,15/02/2024,26.4
+Cartagena,16/02/2024,31.1
+Cartagena,17/02/2024,28.5
+Cartagena,18/02/2024,30.1
+Cartagena,19/02/2024,32.0
+Cartagena,20/02/2024,32.1
+Cartagena,21/02/2024,31.4
+Cartagena,22/02/2024,27.8
+Cartagena,23/02/2024,29.5
+Cartagena,24/02/2024,32.3
+Cartagena,25/02/2024,32.2
+Cartagena,26/02/2024,26.6
+Cartagena,27/02/2024,28.9
+Cartagena,28/02/2024,31.0
+Cartagena,29/02/2024,28.9
+Cartagena,01/03/2024,31.7
+Cartagena,02/03/2024,31.1
+Cartagena,03/03/2024,27.0
+Cartagena,04/03/2024,26.5
+Cartagena,05/03/2024,29.4
+Cartagena,06/03/2024,29.4
+Cartagena,07/03/2024,31.4
+Cartagena,08/03/2024,29.2
+Cartagena,09/03/2024,32.2
+Cartagena,10/03/2024,28.6
+Cartagena,11/03/2024,28.1
+Cartagena,12/03/2024,26.4
+Cartagena,13/03/2024,32.9
+Cartagena,14/03/2024,32.0
+Cartagena,15/03/2024,28.7
+Cartagena,16/03/2024,31.9
+Cartagena,17/03/2024,26.6
+Cartagena,18/03/2024,30.0
+Cartagena,19/03/2024,26.5
+Cartagena,20/03/2024,26.4
+Cartagena,21/03/2024,32.6
+Cartagena,22/03/2024,29.3
+Cartagena,23/03/2024,26.8
+Cartagena,24/03/2024,30.9
+Cartagena,25/03/2024,31.7
+Cartagena,26/03/2024,27.1
+Cartagena,27/03/2024,26.9
+Cartagena,28/03/2024,30.2
+Cartagena,29/03/2024,28.7
+Cartagena,30/03/2024,29.3
+Cartagena,31/03/2024,28.3
+Cartagena,01/04/2024,28.5
+Cartagena,02/04/2024,28.2
+Cartagena,03/04/2024,30.1
+Cartagena,04/04/2024,27.0
+Cartagena,05/04/2024,29.5
+Cartagena,06/04/2024,28.3
+Cartagena,07/04/2024,29.3
+Cartagena,08/04/2024,28.1
+Cartagena,09/04/2024,30.6
+Cartagena,10/04/2024,28.2
+Cartagena,11/04/2024,31.6
+Cartagena,12/04/2024,32.1
+Cartagena,13/04/2024,27.2
+Cartagena,14/04/2024,31.6
+Cartagena,15/04/2024,30.1
+Cartagena,16/04/2024,26.4
+Cartagena,17/04/2024,27.0
+Cartagena,18/04/2024,27.7
+Cartagena,19/04/2024,30.8
+Cartagena,20/04/2024,29.1
+Cartagena,21/04/2024,29.9
+Cartagena,22/04/2024,27.8
+Cartagena,23/04/2024,32.3
+Cartagena,24/04/2024,28.9
+Cartagena,25/04/2024,27.7
+Cartagena,26/04/2024,28.2
+Cartagena,27/04/2024,32.4
+Cartagena,28/04/2024,30.0
+Cartagena,29/04/2024,32.0
+Cartagena,30/04/2024,28.4
+Cartagena,01/05/2024,30.8
+Cartagena,02/05/2024,31.4
+Cartagena,03/05/2024,27.2
+Cartagena,04/05/2024,28.1
+Cartagena,05/05/2024,27.6
+Cartagena,06/05/2024,26.6
+Cartagena,07/05/2024,28.6
+Cartagena,08/05/2024,30.4
+Cartagena,09/05/2024,31.8
+Cartagena,10/05/2024,27.2
+Cartagena,11/05/2024,32.8
+Cartagena,12/05/2024,29.5
+Cartagena,13/05/2024,31.7
+Cartagena,14/05/2024,29.3
+Cartagena,15/05/2024,29.4
+Cartagena,16/05/2024,29.1
+Cartagena,17/05/2024,28.3
+Cartagena,18/05/2024,30.1
+Cartagena,19/05/2024,26.5
+Cartagena,20/05/2024,27.5
+Cartagena,21/05/2024,26.6
+Cartagena,22/05/2024,32.0
+Cartagena,23/05/2024,29.4
+Cartagena,24/05/2024,29.4
+Cartagena,25/05/2024,29.3
+Cartagena,26/05/2024,28.5
+Cartagena,27/05/2024,31.0
+Cartagena,28/05/2024,32.8
+Cartagena,29/05/2024,26.4
+Cartagena,30/05/2024,27.4
+Cartagena,31/05/2024,32.2
+Cartagena,01/06/2024,26.5
+Cartagena,02/06/2024,32.4
+Cartagena,03/06/2024,29.0
+Cartagena,04/06/2024,27.3
+Cartagena,05/06/2024,27.0
+Cartagena,06/06/2024,29.3
+Cartagena,07/06/2024,28.2
+Cartagena,08/06/2024,28.7
+Cartagena,09/06/2024,28.4
+Cartagena,10/06/2024,31.6
+Cartagena,11/06/2024,32.1
+Cartagena,12/06/2024,28.6
+Cartagena,13/06/2024,32.6
+Cartagena,14/06/2024,26.3
+Cartagena,15/06/2024,26.1
+Cartagena,16/06/2024,31.2
+Cartagena,17/06/2024,28.5
+Cartagena,18/06/2024,27.7
+Cartagena,19/06/2024,32.2
+Cartagena,20/06/2024,29.0
+Cartagena,21/06/2024,31.6
+Cartagena,22/06/2024,30.5
+Cartagena,23/06/2024,30.9
+Cartagena,24/06/2024,32.4
+Cartagena,25/06/2024,27.6
+Cartagena,26/06/2024,28.8
+Cartagena,27/06/2024,30.8
+Cartagena,28/06/2024,29.9
+Cartagena,29/06/2024,30.9
+Cartagena,30/06/2024,30.4
+Cartagena,01/07/2024,29.5
+Cartagena,02/07/2024,30.1
+Cartagena,03/07/2024,26.5
+Cartagena,04/07/2024,31.9
+Cartagena,05/07/2024,28.7
+Cartagena,06/07/2024,28.7
+Cartagena,07/07/2024,30.1
+Cartagena,08/07/2024,29.4
+Cartagena,09/07/2024,28.5
+Cartagena,10/07/2024,31.8
+Cartagena,11/07/2024,28.1
+Cartagena,12/07/2024,32.2
+Cartagena,13/07/2024,30.4
+Cartagena,14/07/2024,32.5
+Cartagena,15/07/2024,28.3
+Cartagena,16/07/2024,30.7
+Cartagena,17/07/2024,31.3
+Cartagena,18/07/2024,30.4
+Cartagena,19/07/2024,29.3
+Cartagena,20/07/2024,27.4
+Cartagena,21/07/2024,27.9
+Cartagena,22/07/2024,29.8
+Cartagena,23/07/2024,32.3
+Cartagena,24/07/2024,27.9
+Cartagena,25/07/2024,30.2
+Cartagena,26/07/2024,33.0
+Cartagena,27/07/2024,26.0
+Cartagena,28/07/2024,30.5
+Cartagena,29/07/2024,28.0
+Cartagena,30/07/2024,30.1
+Cartagena,31/07/2024,26.7
+Cartagena,01/08/2024,30.0
+Cartagena,02/08/2024,30.2
+Cartagena,03/08/2024,30.3
+Cartagena,04/08/2024,26.5
+Cartagena,05/08/2024,26.6
+Cartagena,06/08/2024,31.4
+Cartagena,07/08/2024,29.1
+Cartagena,08/08/2024,28.7
+Cartagena,09/08/2024,32.4
+Cartagena,10/08/2024,29.2
+Cartagena,11/08/2024,29.1
+Cartagena,12/08/2024,27.0
+Cartagena,13/08/2024,30.9
+Cartagena,14/08/2024,26.9
+Cartagena,15/08/2024,30.6
+Cartagena,16/08/2024,28.9
+Cartagena,17/08/2024,26.0
+Cartagena,18/08/2024,31.9
+Cartagena,19/08/2024,28.9
+Cartagena,20/08/2024,28.0
+Cartagena,21/08/2024,31.7
+Cartagena,22/08/2024,30.6
+Cartagena,23/08/2024,28.3
+Cartagena,24/08/2024,29.7
+Cartagena,25/08/2024,26.4
+Cartagena,26/08/2024,27.8
+Cartagena,27/08/2024,29.3
+Cartagena,28/08/2024,26.3
+Cartagena,29/08/2024,26.8
+Cartagena,30/08/2024,30.1
+Cartagena,31/08/2024,29.3
+Cartagena,01/09/2024,31.2
+Cartagena,02/09/2024,26.5
+Cartagena,03/09/2024,32.6
+Cartagena,04/09/2024,29.0
+Cartagena,05/09/2024,27.1
+Cartagena,06/09/2024,28.3
+Cartagena,07/09/2024,29.1
+Cartagena,08/09/2024,31.9
+Cartagena,09/09/2024,32.3
+Cartagena,10/09/2024,32.3
+Cartagena,11/09/2024,27.9
+Cartagena,12/09/2024,26.8
+Cartagena,13/09/2024,27.3
+Cartagena,14/09/2024,31.0
+Cartagena,15/09/2024,33.0
+Cartagena,16/09/2024,29.2
+Cartagena,17/09/2024,27.3
+Cartagena,18/09/2024,30.6
+Cartagena,19/09/2024,30.2
+Cartagena,20/09/2024,27.8
+Cartagena,21/09/2024,28.2
+Cartagena,22/09/2024,27.4
+Cartagena,23/09/2024,31.5
+Cartagena,24/09/2024,32.9
+Cartagena,25/09/2024,32.3
+Cartagena,26/09/2024,27.2
+Cartagena,27/09/2024,32.4
+Cartagena,28/09/2024,31.0
+Cartagena,29/09/2024,30.4
+Cartagena,30/09/2024,27.4
+Cartagena,01/10/2024,27.1
+Cartagena,02/10/2024,27.1
+Cartagena,03/10/2024,32.4
+Cartagena,04/10/2024,30.1
+Cartagena,05/10/2024,27.7
+Cartagena,06/10/2024,32.0
+Cartagena,07/10/2024,27.1
+Cartagena,08/10/2024,31.8
+Cartagena,09/10/2024,27.7
+Cartagena,10/10/2024,27.1
+Cartagena,11/10/2024,32.3
+Cartagena,12/10/2024,31.7
+Cartagena,13/10/2024,29.6
+Cartagena,14/10/2024,28.1
+Cartagena,15/10/2024,28.9
+Cartagena,16/10/2024,28.5
+Cartagena,17/10/2024,28.5
+Cartagena,18/10/2024,30.5
+Cartagena,19/10/2024,27.3
+Cartagena,20/10/2024,29.6
+Cartagena,21/10/2024,28.7
+Cartagena,22/10/2024,29.5
+Cartagena,23/10/2024,30.4
+Cartagena,24/10/2024,26.9
+Cartagena,25/10/2024,32.6
+Cartagena,26/10/2024,26.8
+Cartagena,27/10/2024,31.8
+Cartagena,28/10/2024,30.2
+Cartagena,29/10/2024,26.5
+Cartagena,30/10/2024,31.2
+Cartagena,31/10/2024,27.3
+Cartagena,01/11/2024,27.5
+Cartagena,02/11/2024,32.8
+Cartagena,03/11/2024,29.6
+Cartagena,04/11/2024,26.9
+Cartagena,05/11/2024,28.3
+Cartagena,06/11/2024,31.3
+Cartagena,07/11/2024,32.8
+Cartagena,08/11/2024,26.2
+Cartagena,09/11/2024,29.1
+Cartagena,10/11/2024,31.6
+Cartagena,11/11/2024,26.7
+Cartagena,12/11/2024,29.2
+Cartagena,13/11/2024,28.3
+Cartagena,14/11/2024,26.3
+Cartagena,15/11/2024,29.4
+Cartagena,16/11/2024,28.6
+Cartagena,17/11/2024,28.1
+Cartagena,18/11/2024,27.8
+Cartagena,19/11/2024,28.9
+Cartagena,20/11/2024,32.7
+Cartagena,21/11/2024,27.0
+Cartagena,22/11/2024,30.7
+Cartagena,23/11/2024,28.1
+Cartagena,24/11/2024,32.9
+Cartagena,25/11/2024,29.9
+Cartagena,26/11/2024,27.1
+Cartagena,27/11/2024,32.0
+Cartagena,28/11/2024,32.8
+Cartagena,29/11/2024,32.4
+Cartagena,30/11/2024,29.8
+Cartagena,01/12/2024,32.0
+Cartagena,02/12/2024,28.1
+Cartagena,03/12/2024,32.9
+Cartagena,04/12/2024,28.8
+Cartagena,05/12/2024,28.6
+Cartagena,06/12/2024,30.2
+Cartagena,07/12/2024,27.2
+Cartagena,08/12/2024,27.0
+Cartagena,09/12/2024,29.7
+Cartagena,10/12/2024,32.3
+Cartagena,11/12/2024,29.8
+Cartagena,12/12/2024,26.7
+Cartagena,13/12/2024,28.6
+Cartagena,14/12/2024,27.7
+Cartagena,15/12/2024,32.0
+Cartagena,16/12/2024,27.9
+Cartagena,17/12/2024,31.9
+Cartagena,18/12/2024,30.4
+Cartagena,19/12/2024,33.0
+Cartagena,20/12/2024,31.5
+Cartagena,21/12/2024,32.2
+Cartagena,22/12/2024,26.8
+Cartagena,23/12/2024,32.5
+Cartagena,24/12/2024,28.3
+Cartagena,25/12/2024,32.9
+Cartagena,26/12/2024,30.4
+Cartagena,27/12/2024,29.6
+Cartagena,28/12/2024,30.7
+Cartagena,29/12/2024,27.5
+Cartagena,30/12/2024,27.2
+Cartagena,31/12/2024,30.9
+Manizales,01/01/2024,13.2
+Manizales,02/01/2024,13.3
+Manizales,03/01/2024,18.8
+Manizales,04/01/2024,15.0
+Manizales,05/01/2024,19.3
+Manizales,06/01/2024,21.6
+Manizales,07/01/2024,15.0
+Manizales,08/01/2024,16.3
+Manizales,09/01/2024,15.1
+Manizales,10/01/2024,21.1
+Manizales,11/01/2024,18.2
+Manizales,12/01/2024,17.7
+Manizales,13/01/2024,20.0
+Manizales,14/01/2024,16.0
+Manizales,15/01/2024,21.5
+Manizales,16/01/2024,19.4
+Manizales,17/01/2024,21.8
+Manizales,18/01/2024,17.2
+Manizales,19/01/2024,21.8
+Manizales,20/01/2024,20.3
+Manizales,21/01/2024,17.7
+Manizales,22/01/2024,18.5
+Manizales,23/01/2024,19.1
+Manizales,24/01/2024,12.2
+Manizales,25/01/2024,18.2
+Manizales,26/01/2024,14.4
+Manizales,27/01/2024,19.7
+Manizales,28/01/2024,15.0
+Manizales,29/01/2024,21.8
+Manizales,30/01/2024,14.3
+Manizales,31/01/2024,16.9
+Manizales,01/02/2024,19.2
+Manizales,02/02/2024,12.1
+Manizales,03/02/2024,19.5
+Manizales,04/02/2024,19.5
+Manizales,05/02/2024,19.2
+Manizales,06/02/2024,18.8
+Manizales,07/02/2024,12.6
+Manizales,08/02/2024,14.9
+Manizales,09/02/2024,19.3
+Manizales,10/02/2024,17.2
+Manizales,11/02/2024,16.8
+Manizales,12/02/2024,17.2
+Manizales,13/02/2024,13.8
+Manizales,14/02/2024,15.8
+Manizales,15/02/2024,14.5
+Manizales,16/02/2024,18.0
+Manizales,17/02/2024,12.6
+Manizales,18/02/2024,20.7
+Manizales,19/02/2024,21.9
+Manizales,20/02/2024,14.4
+Manizales,21/02/2024,12.6
+Manizales,22/02/2024,13.5
+Manizales,23/02/2024,17.5
+Manizales,24/02/2024,17.5
+Manizales,25/02/2024,19.1
+Manizales,26/02/2024,17.6
+Manizales,27/02/2024,19.7
+Manizales,28/02/2024,16.4
+Manizales,29/02/2024,13.1
+Manizales,01/03/2024,21.7
+Manizales,02/03/2024,12.4
+Manizales,03/03/2024,16.8
+Manizales,04/03/2024,18.7
+Manizales,05/03/2024,16.6
+Manizales,06/03/2024,20.6
+Manizales,07/03/2024,14.1
+Manizales,08/03/2024,12.7
+Manizales,09/03/2024,21.5
+Manizales,10/03/2024,15.1
+Manizales,11/03/2024,14.0
+Manizales,12/03/2024,15.3
+Manizales,13/03/2024,12.1
+Manizales,14/03/2024,19.1
+Manizales,15/03/2024,20.7
+Manizales,16/03/2024,20.7
+Manizales,17/03/2024,19.0
+Manizales,18/03/2024,20.2
+Manizales,19/03/2024,18.5
+Manizales,20/03/2024,21.3
+Manizales,21/03/2024,21.9
+Manizales,22/03/2024,19.8
+Manizales,23/03/2024,12.9
+Manizales,24/03/2024,15.2
+Manizales,25/03/2024,17.4
+Manizales,26/03/2024,20.0
+Manizales,27/03/2024,17.7
+Manizales,28/03/2024,14.7
+Manizales,29/03/2024,16.3
+Manizales,30/03/2024,16.6
+Manizales,31/03/2024,17.5
+Manizales,01/04/2024,18.8
+Manizales,02/04/2024,19.9
+Manizales,03/04/2024,13.0
+Manizales,04/04/2024,13.2
+Manizales,05/04/2024,16.0
+Manizales,06/04/2024,17.6
+Manizales,07/04/2024,13.1
+Manizales,08/04/2024,21.4
+Manizales,09/04/2024,18.3
+Manizales,10/04/2024,19.4
+Manizales,11/04/2024,20.2
+Manizales,12/04/2024,16.5
+Manizales,13/04/2024,15.2
+Manizales,14/04/2024,18.2
+Manizales,15/04/2024,14.7
+Manizales,16/04/2024,18.7
+Manizales,17/04/2024,14.1
+Manizales,18/04/2024,15.1
+Manizales,19/04/2024,15.8
+Manizales,20/04/2024,17.7
+Manizales,21/04/2024,20.3
+Manizales,22/04/2024,21.3
+Manizales,23/04/2024,19.7
+Manizales,24/04/2024,20.0
+Manizales,25/04/2024,19.7
+Manizales,26/04/2024,15.3
+Manizales,27/04/2024,15.5
+Manizales,28/04/2024,15.1
+Manizales,29/04/2024,14.1
+Manizales,30/04/2024,19.7
+Manizales,01/05/2024,20.6
+Manizales,02/05/2024,12.6
+Manizales,03/05/2024,20.4
+Manizales,04/05/2024,18.8
+Manizales,05/05/2024,20.6
+Manizales,06/05/2024,20.5
+Manizales,07/05/2024,19.1
+Manizales,08/05/2024,13.2
+Manizales,09/05/2024,21.7
+Manizales,10/05/2024,20.8
+Manizales,11/05/2024,19.2
+Manizales,12/05/2024,14.4
+Manizales,13/05/2024,13.7
+Manizales,14/05/2024,16.6
+Manizales,15/05/2024,14.0
+Manizales,16/05/2024,13.2
+Manizales,17/05/2024,19.0
+Manizales,18/05/2024,16.9
+Manizales,19/05/2024,19.8
+Manizales,20/05/2024,21.5
+Manizales,21/05/2024,20.0
+Manizales,22/05/2024,12.3
+Manizales,23/05/2024,15.2
+Manizales,24/05/2024,17.3
+Manizales,25/05/2024,19.9
+Manizales,26/05/2024,16.5
+Manizales,27/05/2024,12.7
+Manizales,28/05/2024,18.7
+Manizales,29/05/2024,20.9
+Manizales,30/05/2024,12.7
+Manizales,31/05/2024,13.3
+Manizales,01/06/2024,15.0
+Manizales,02/06/2024,19.6
+Manizales,03/06/2024,12.4
+Manizales,04/06/2024,14.6
+Manizales,05/06/2024,21.4
+Manizales,06/06/2024,19.9
+Manizales,07/06/2024,12.5
+Manizales,08/06/2024,16.5
+Manizales,09/06/2024,17.8
+Manizales,10/06/2024,14.3
+Manizales,11/06/2024,18.5
+Manizales,12/06/2024,14.6
+Manizales,13/06/2024,20.1
+Manizales,14/06/2024,20.8
+Manizales,15/06/2024,16.3
+Manizales,16/06/2024,12.1
+Manizales,17/06/2024,13.9
+Manizales,18/06/2024,19.0
+Manizales,19/06/2024,18.5
+Manizales,20/06/2024,18.0
+Manizales,21/06/2024,14.5
+Manizales,22/06/2024,18.0
+Manizales,23/06/2024,14.0
+Manizales,24/06/2024,13.3
+Manizales,25/06/2024,15.7
+Manizales,26/06/2024,16.0
+Manizales,27/06/2024,21.7
+Manizales,28/06/2024,16.2
+Manizales,29/06/2024,16.5
+Manizales,30/06/2024,21.0
+Manizales,01/07/2024,15.4
+Manizales,02/07/2024,17.7
+Manizales,03/07/2024,15.3
+Manizales,04/07/2024,18.2
+Manizales,05/07/2024,15.3
+Manizales,06/07/2024,18.3
+Manizales,07/07/2024,14.4
+Manizales,08/07/2024,15.1
+Manizales,09/07/2024,14.8
+Manizales,10/07/2024,16.0
+Manizales,11/07/2024,14.7
+Manizales,12/07/2024,17.9
+Manizales,13/07/2024,14.2
+Manizales,14/07/2024,15.7
+Manizales,15/07/2024,16.2
+Manizales,16/07/2024,18.4
+Manizales,17/07/2024,16.2
+Manizales,18/07/2024,16.9
+Manizales,19/07/2024,13.4
+Manizales,20/07/2024,21.7
+Manizales,21/07/2024,20.6
+Manizales,22/07/2024,13.8
+Manizales,23/07/2024,20.0
+Manizales,24/07/2024,15.6
+Manizales,25/07/2024,20.7
+Manizales,26/07/2024,12.4
+Manizales,27/07/2024,18.3
+Manizales,28/07/2024,21.8
+Manizales,29/07/2024,15.7
+Manizales,30/07/2024,18.8
+Manizales,31/07/2024,17.2
+Manizales,01/08/2024,13.1
+Manizales,02/08/2024,15.3
+Manizales,03/08/2024,18.6
+Manizales,04/08/2024,13.1
+Manizales,05/08/2024,22.0
+Manizales,06/08/2024,15.8
+Manizales,07/08/2024,17.1
+Manizales,08/08/2024,13.8
+Manizales,09/08/2024,18.9
+Manizales,10/08/2024,12.6
+Manizales,11/08/2024,19.0
+Manizales,12/08/2024,14.9
+Manizales,13/08/2024,19.0
+Manizales,14/08/2024,17.3
+Manizales,15/08/2024,17.7
+Manizales,16/08/2024,21.8
+Manizales,17/08/2024,21.9
+Manizales,18/08/2024,15.3
+Manizales,19/08/2024,17.4
+Manizales,20/08/2024,15.7
+Manizales,21/08/2024,21.1
+Manizales,22/08/2024,16.8
+Manizales,23/08/2024,17.2
+Manizales,24/08/2024,16.4
+Manizales,25/08/2024,20.9
+Manizales,26/08/2024,19.4
+Manizales,27/08/2024,17.1
+Manizales,28/08/2024,19.2
+Manizales,29/08/2024,21.7
+Manizales,30/08/2024,18.8
+Manizales,31/08/2024,19.8
+Manizales,01/09/2024,18.6
+Manizales,02/09/2024,13.3
+Manizales,03/09/2024,18.7
+Manizales,04/09/2024,19.1
+Manizales,05/09/2024,15.7
+Manizales,06/09/2024,17.3
+Manizales,07/09/2024,19.2
+Manizales,08/09/2024,21.6
+Manizales,09/09/2024,12.5
+Manizales,10/09/2024,22.0
+Manizales,11/09/2024,12.8
+Manizales,12/09/2024,21.0
+Manizales,13/09/2024,15.0
+Manizales,14/09/2024,20.3
+Manizales,15/09/2024,20.1
+Manizales,16/09/2024,13.4
+Manizales,17/09/2024,16.2
+Manizales,18/09/2024,14.4
+Manizales,19/09/2024,14.5
+Manizales,20/09/2024,21.2
+Manizales,21/09/2024,21.7
+Manizales,22/09/2024,18.0
+Manizales,23/09/2024,19.3
+Manizales,24/09/2024,19.0
+Manizales,25/09/2024,20.5
+Manizales,26/09/2024,13.5
+Manizales,27/09/2024,18.0
+Manizales,28/09/2024,16.5
+Manizales,29/09/2024,19.9
+Manizales,30/09/2024,20.1
+Manizales,01/10/2024,20.2
+Manizales,02/10/2024,14.7
+Manizales,03/10/2024,20.0
+Manizales,04/10/2024,12.7
+Manizales,05/10/2024,18.2
+Manizales,06/10/2024,17.7
+Manizales,07/10/2024,14.2
+Manizales,08/10/2024,21.3
+Manizales,09/10/2024,15.9
+Manizales,10/10/2024,13.1
+Manizales,11/10/2024,21.0
+Manizales,12/10/2024,17.2
+Manizales,13/10/2024,17.4
+Manizales,14/10/2024,14.0
+Manizales,15/10/2024,18.8
+Manizales,16/10/2024,21.2
+Manizales,17/10/2024,13.9
+Manizales,18/10/2024,21.6
+Manizales,19/10/2024,12.9
+Manizales,20/10/2024,19.9
+Manizales,21/10/2024,16.1
+Manizales,22/10/2024,20.9
+Manizales,23/10/2024,19.7
+Manizales,24/10/2024,18.1
+Manizales,25/10/2024,15.0
+Manizales,26/10/2024,14.1
+Manizales,27/10/2024,20.4
+Manizales,28/10/2024,17.3
+Manizales,29/10/2024,18.1
+Manizales,30/10/2024,20.8
+Manizales,31/10/2024,19.0
+Manizales,01/11/2024,20.2
+Manizales,02/11/2024,12.7
+Manizales,03/11/2024,21.7
+Manizales,04/11/2024,12.5
+Manizales,05/11/2024,20.5
+Manizales,06/11/2024,15.6
+Manizales,07/11/2024,12.4
+Manizales,08/11/2024,17.3
+Manizales,09/11/2024,17.6
+Manizales,10/11/2024,20.4
+Manizales,11/11/2024,20.2
+Manizales,12/11/2024,18.0
+Manizales,13/11/2024,14.1
+Manizales,14/11/2024,19.8
+Manizales,15/11/2024,12.5
+Manizales,16/11/2024,13.4
+Manizales,17/11/2024,19.7
+Manizales,18/11/2024,12.2
+Manizales,19/11/2024,15.7
+Manizales,20/11/2024,18.6
+Manizales,21/11/2024,20.9
+Manizales,22/11/2024,14.3
+Manizales,23/11/2024,18.8
+Manizales,24/11/2024,12.7
+Manizales,25/11/2024,19.6
+Manizales,26/11/2024,13.0
+Manizales,27/11/2024,12.1
+Manizales,28/11/2024,16.1
+Manizales,29/11/2024,21.8
+Manizales,30/11/2024,17.9
+Manizales,01/12/2024,18.6
+Manizales,02/12/2024,20.2
+Manizales,03/12/2024,15.6
+Manizales,04/12/2024,16.9
+Manizales,05/12/2024,17.7
+Manizales,06/12/2024,12.0
+Manizales,07/12/2024,15.5
+Manizales,08/12/2024,13.5
+Manizales,09/12/2024,19.1
+Manizales,10/12/2024,17.3
+Manizales,11/12/2024,13.6
+Manizales,12/12/2024,14.5
+Manizales,13/12/2024,17.2
+Manizales,14/12/2024,14.6
+Manizales,15/12/2024,19.9
+Manizales,16/12/2024,19.2
+Manizales,17/12/2024,16.5
+Manizales,18/12/2024,20.3
+Manizales,19/12/2024,18.2
+Manizales,20/12/2024,18.4
+Manizales,21/12/2024,15.4
+Manizales,22/12/2024,21.2
+Manizales,23/12/2024,18.1
+Manizales,24/12/2024,17.9
+Manizales,25/12/2024,16.8
+Manizales,26/12/2024,19.5
+Manizales,27/12/2024,12.5
+Manizales,28/12/2024,17.3
+Manizales,29/12/2024,13.7
+Manizales,30/12/2024,15.9
+Manizales,31/12/2024,19.9
+Cali,01/01/2024,24.1
+Cali,02/01/2024,24.7
+Cali,03/01/2024,30.1
+Cali,04/01/2024,26.7
+Cali,05/01/2024,21.9
+Cali,06/01/2024,29.1
+Cali,07/01/2024,26.2
+Cali,08/01/2024,22.8
+Cali,09/01/2024,23.9
+Cali,10/01/2024,29.5
+Cali,11/01/2024,30.7
+Cali,12/01/2024,26.4
+Cali,13/01/2024,25.2
+Cali,14/01/2024,23.1
+Cali,15/01/2024,23.9
+Cali,16/01/2024,24.0
+Cali,17/01/2024,23.7
+Cali,18/01/2024,30.3
+Cali,19/01/2024,30.9
+Cali,20/01/2024,28.8
+Cali,21/01/2024,23.7
+Cali,22/01/2024,21.5
+Cali,23/01/2024,20.8
+Cali,24/01/2024,29.3
+Cali,25/01/2024,26.5
+Cali,26/01/2024,29.9
+Cali,27/01/2024,24.3
+Cali,28/01/2024,24.2
+Cali,29/01/2024,21.7
+Cali,30/01/2024,30.5
+Cali,31/01/2024,27.8
+Cali,01/02/2024,21.6
+Cali,02/02/2024,27.6
+Cali,03/02/2024,28.8
+Cali,04/02/2024,25.9
+Cali,05/02/2024,28.8
+Cali,06/02/2024,22.0
+Cali,07/02/2024,20.2
+Cali,08/02/2024,23.5
+Cali,09/02/2024,22.3
+Cali,10/02/2024,30.7
+Cali,11/02/2024,27.2
+Cali,12/02/2024,27.4
+Cali,13/02/2024,29.4
+Cali,14/02/2024,24.4
+Cali,15/02/2024,28.7
+Cali,16/02/2024,31.0
+Cali,17/02/2024,22.8
+Cali,18/02/2024,26.5
+Cali,19/02/2024,28.0
+Cali,20/02/2024,31.8
+Cali,21/02/2024,29.5
+Cali,22/02/2024,22.2
+Cali,23/02/2024,23.0
+Cali,24/02/2024,30.2
+Cali,25/02/2024,23.0
+Cali,26/02/2024,26.9
+Cali,27/02/2024,29.4
+Cali,28/02/2024,29.5
+Cali,29/02/2024,29.6
+Cali,01/03/2024,27.5
+Cali,02/03/2024,31.3
+Cali,03/03/2024,26.4
+Cali,04/03/2024,21.7
+Cali,05/03/2024,20.3
+Cali,06/03/2024,29.9
+Cali,07/03/2024,20.1
+Cali,08/03/2024,26.6
+Cali,09/03/2024,30.7
+Cali,10/03/2024,30.9
+Cali,11/03/2024,30.5
+Cali,12/03/2024,24.3
+Cali,13/03/2024,22.6
+Cali,14/03/2024,20.3
+Cali,15/03/2024,22.1
+Cali,16/03/2024,23.8
+Cali,17/03/2024,29.8
+Cali,18/03/2024,28.3
+Cali,19/03/2024,24.9
+Cali,20/03/2024,30.5
+Cali,21/03/2024,22.5
+Cali,22/03/2024,29.9
+Cali,23/03/2024,31.7
+Cali,24/03/2024,31.6
+Cali,25/03/2024,30.6
+Cali,26/03/2024,21.5
+Cali,27/03/2024,27.8
+Cali,28/03/2024,20.0
+Cali,29/03/2024,20.4
+Cali,30/03/2024,31.3
+Cali,31/03/2024,27.6
+Cali,01/04/2024,23.1
+Cali,02/04/2024,31.5
+Cali,03/04/2024,31.1
+Cali,04/04/2024,23.3
+Cali,05/04/2024,31.7
+Cali,06/04/2024,28.6
+Cali,07/04/2024,26.1
+Cali,08/04/2024,28.0
+Cali,09/04/2024,31.2
+Cali,10/04/2024,24.5
+Cali,11/04/2024,26.2
+Cali,12/04/2024,29.2
+Cali,13/04/2024,21.4
+Cali,14/04/2024,26.7
+Cali,15/04/2024,29.8
+Cali,16/04/2024,27.4
+Cali,17/04/2024,20.4
+Cali,18/04/2024,27.3
+Cali,19/04/2024,27.7
+Cali,20/04/2024,21.2
+Cali,21/04/2024,21.1
+Cali,22/04/2024,22.3
+Cali,23/04/2024,30.5
+Cali,24/04/2024,22.2
+Cali,25/04/2024,28.2
+Cali,26/04/2024,25.2
+Cali,27/04/2024,26.0
+Cali,28/04/2024,20.4
+Cali,29/04/2024,25.8
+Cali,30/04/2024,21.8
+Cali,01/05/2024,32.0
+Cali,02/05/2024,22.5
+Cali,03/05/2024,23.7
+Cali,04/05/2024,21.0
+Cali,05/05/2024,27.1
+Cali,06/05/2024,27.1
+Cali,07/05/2024,28.0
+Cali,08/05/2024,27.4
+Cali,09/05/2024,29.1
+Cali,10/05/2024,23.3
+Cali,11/05/2024,30.7
+Cali,12/05/2024,23.9
+Cali,13/05/2024,29.0
+Cali,14/05/2024,30.9
+Cali,15/05/2024,27.7
+Cali,16/05/2024,27.0
+Cali,17/05/2024,27.3
+Cali,18/05/2024,20.8
+Cali,19/05/2024,30.8
+Cali,20/05/2024,23.1
+Cali,21/05/2024,23.0
+Cali,22/05/2024,29.5
+Cali,23/05/2024,31.4
+Cali,24/05/2024,27.1
+Cali,25/05/2024,31.2
+Cali,26/05/2024,23.8
+Cali,27/05/2024,20.1
+Cali,28/05/2024,25.1
+Cali,29/05/2024,30.7
+Cali,30/05/2024,25.2
+Cali,31/05/2024,22.1
+Cali,01/06/2024,22.4
+Cali,02/06/2024,23.8
+Cali,03/06/2024,31.3
+Cali,04/06/2024,20.3
+Cali,05/06/2024,25.5
+Cali,06/06/2024,23.4
+Cali,07/06/2024,27.2
+Cali,08/06/2024,23.3
+Cali,09/06/2024,23.8
+Cali,10/06/2024,22.8
+Cali,11/06/2024,29.2
+Cali,12/06/2024,24.8
+Cali,13/06/2024,29.2
+Cali,14/06/2024,21.2
+Cali,15/06/2024,30.4
+Cali,16/06/2024,24.3
+Cali,17/06/2024,26.5
+Cali,18/06/2024,23.8
+Cali,19/06/2024,22.8
+Cali,20/06/2024,22.7
+Cali,21/06/2024,25.3
+Cali,22/06/2024,23.3
+Cali,23/06/2024,29.2
+Cali,24/06/2024,26.4
+Cali,25/06/2024,23.2
+Cali,26/06/2024,23.5
+Cali,27/06/2024,20.4
+Cali,28/06/2024,20.4
+Cali,29/06/2024,25.3
+Cali,30/06/2024,30.2
+Cali,01/07/2024,29.6
+Cali,02/07/2024,25.1
+Cali,03/07/2024,21.5
+Cali,04/07/2024,28.9
+Cali,05/07/2024,25.2
+Cali,06/07/2024,31.8
+Cali,07/07/2024,25.2
+Cali,08/07/2024,26.1
+Cali,09/07/2024,25.0
+Cali,10/07/2024,21.8
+Cali,11/07/2024,28.3
+Cali,12/07/2024,31.8
+Cali,13/07/2024,23.5
+Cali,14/07/2024,23.9
+Cali,15/07/2024,29.6
+Cali,16/07/2024,29.5
+Cali,17/07/2024,22.2
+Cali,18/07/2024,28.5
+Cali,19/07/2024,27.8
+Cali,20/07/2024,31.1
+Cali,21/07/2024,21.7
+Cali,22/07/2024,24.9
+Cali,23/07/2024,28.0
+Cali,24/07/2024,25.3
+Cali,25/07/2024,21.2
+Cali,26/07/2024,24.8
+Cali,27/07/2024,21.4
+Cali,28/07/2024,28.5
+Cali,29/07/2024,31.8
+Cali,30/07/2024,28.8
+Cali,31/07/2024,31.5
+Cali,01/08/2024,30.0
+Cali,02/08/2024,29.4
+Cali,03/08/2024,20.4
+Cali,04/08/2024,20.9
+Cali,05/08/2024,29.5
+Cali,06/08/2024,30.4
+Cali,07/08/2024,31.4
+Cali,08/08/2024,21.4
+Cali,09/08/2024,25.2
+Cali,10/08/2024,23.5
+Cali,11/08/2024,25.0
+Cali,12/08/2024,29.9
+Cali,13/08/2024,23.3
+Cali,14/08/2024,29.4
+Cali,15/08/2024,30.4
+Cali,16/08/2024,23.7
+Cali,17/08/2024,23.9
+Cali,18/08/2024,27.5
+Cali,19/08/2024,25.7
+Cali,20/08/2024,23.6
+Cali,21/08/2024,20.3
+Cali,22/08/2024,27.0
+Cali,23/08/2024,27.2
+Cali,24/08/2024,22.9
+Cali,25/08/2024,23.3
+Cali,26/08/2024,24.8
+Cali,27/08/2024,31.0
+Cali,28/08/2024,26.5
+Cali,29/08/2024,24.3
+Cali,30/08/2024,21.5
+Cali,31/08/2024,24.5
+Cali,01/09/2024,20.4
+Cali,02/09/2024,30.7
+Cali,03/09/2024,21.0
+Cali,04/09/2024,30.4
+Cali,05/09/2024,25.8
+Cali,06/09/2024,31.9
+Cali,07/09/2024,20.4
+Cali,08/09/2024,21.7
+Cali,09/09/2024,26.0
+Cali,10/09/2024,26.0
+Cali,11/09/2024,28.6
+Cali,12/09/2024,25.6
+Cali,13/09/2024,21.8
+Cali,14/09/2024,29.0
+Cali,15/09/2024,30.3
+Cali,16/09/2024,31.9
+Cali,17/09/2024,20.5
+Cali,18/09/2024,30.5
+Cali,19/09/2024,31.7
+Cali,20/09/2024,22.4
+Cali,21/09/2024,26.8
+Cali,22/09/2024,22.1
+Cali,23/09/2024,28.0
+Cali,24/09/2024,27.2
+Cali,25/09/2024,22.5
+Cali,26/09/2024,30.8
+Cali,27/09/2024,24.7
+Cali,28/09/2024,31.5
+Cali,29/09/2024,23.0
+Cali,30/09/2024,31.5
+Cali,01/10/2024,20.5
+Cali,02/10/2024,27.5
+Cali,03/10/2024,26.8
+Cali,04/10/2024,20.3
+Cali,05/10/2024,23.0
+Cali,06/10/2024,31.3
+Cali,07/10/2024,29.1
+Cali,08/10/2024,24.5
+Cali,09/10/2024,29.2
+Cali,10/10/2024,21.0
+Cali,11/10/2024,22.0
+Cali,12/10/2024,29.8
+Cali,13/10/2024,22.3
+Cali,14/10/2024,26.1
+Cali,15/10/2024,28.4
+Cali,16/10/2024,28.3
+Cali,17/10/2024,28.7
+Cali,18/10/2024,29.4
+Cali,19/10/2024,29.2
+Cali,20/10/2024,22.2
+Cali,21/10/2024,20.8
+Cali,22/10/2024,29.0
+Cali,23/10/2024,22.6
+Cali,24/10/2024,23.1
+Cali,25/10/2024,20.1
+Cali,26/10/2024,23.2
+Cali,27/10/2024,20.6
+Cali,28/10/2024,21.5
+Cali,29/10/2024,27.6
+Cali,30/10/2024,30.1
+Cali,31/10/2024,24.0
+Cali,01/11/2024,21.0
+Cali,02/11/2024,28.8
+Cali,03/11/2024,30.6
+Cali,04/11/2024,27.0
+Cali,05/11/2024,31.4
+Cali,06/11/2024,30.3
+Cali,07/11/2024,23.8
+Cali,08/11/2024,29.6
+Cali,09/11/2024,30.0
+Cali,10/11/2024,25.1
+Cali,11/11/2024,24.6
+Cali,12/11/2024,21.7
+Cali,13/11/2024,26.8
+Cali,14/11/2024,23.9
+Cali,15/11/2024,21.2
+Cali,16/11/2024,23.9
+Cali,17/11/2024,27.4
+Cali,18/11/2024,24.9
+Cali,19/11/2024,25.0
+Cali,20/11/2024,27.1
+Cali,21/11/2024,30.8
+Cali,22/11/2024,28.6
+Cali,23/11/2024,25.7
+Cali,24/11/2024,31.5
+Cali,25/11/2024,30.0
+Cali,26/11/2024,21.9
+Cali,27/11/2024,30.6
+Cali,28/11/2024,22.0
+Cali,29/11/2024,24.1
+Cali,30/11/2024,30.5
+Cali,01/12/2024,31.6
+Cali,02/12/2024,26.2
+Cali,03/12/2024,29.0
+Cali,04/12/2024,21.8
+Cali,05/12/2024,22.7
+Cali,06/12/2024,29.8
+Cali,07/12/2024,28.7
+Cali,08/12/2024,28.7
+Cali,09/12/2024,23.5
+Cali,10/12/2024,30.0
+Cali,11/12/2024,27.3
+Cali,12/12/2024,29.5
+Cali,13/12/2024,29.9
+Cali,14/12/2024,26.4
+Cali,15/12/2024,25.6
+Cali,16/12/2024,30.2
+Cali,17/12/2024,26.2
+Cali,18/12/2024,30.7
+Cali,19/12/2024,29.0
+Cali,20/12/2024,25.9
+Cali,21/12/2024,23.2
+Cali,22/12/2024,21.4
+Cali,23/12/2024,27.4
+Cali,24/12/2024,24.5
+Cali,25/12/2024,23.5
+Cali,26/12/2024,26.1
+Cali,27/12/2024,20.9
+Cali,28/12/2024,24.9
+Cali,29/12/2024,28.7
+Cali,30/12/2024,22.7
+Cali,31/12/2024,24.7
